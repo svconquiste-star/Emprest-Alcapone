@@ -2,7 +2,7 @@
 
 import { createContext, useContext } from 'react';
 
-const WHATSAPP_PHONE = '5534999118473';
+const WHATSAPP_PHONE = '5534997407562';
 
 const WhatsAppContext = createContext({
   phone: WHATSAPP_PHONE,
